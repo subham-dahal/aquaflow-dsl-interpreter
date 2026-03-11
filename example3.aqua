@@ -1,0 +1,37 @@
+// Example 3: River Flow Analysis
+// This demonstrates different river types and flow analysis scenarios
+
+// Define rivers with different sensitivity to rainfall
+let sensitive_river = root(10.0, 2.0);   // Very sensitive - low rain trigger
+let moderate_river = root(30.0, 8.0);    // Moderately sensitive
+let stable_river = root(100.0, 25.0);    // Very stable - high rain trigger
+
+// Output initial flows
+output sensitive_river;
+output moderate_river;
+output stable_river;
+
+// Test with light rainfall (should only affect sensitive river)
+rain 5.0;
+simulate 1;
+
+// Test with moderate rainfall (should affect sensitive and moderate rivers)
+rain 12.0;
+simulate 1;
+
+// Test with heavy rainfall (should affect all rivers)
+rain 30.0;
+simulate 1;
+
+// Test dry period (should show base flows only)
+rain 0.0;
+simulate 2;
+
+// Test extreme weather event
+rain 50.0;
+simulate 1;
+
+// Final analysis - show how different rivers respond
+output sensitive_river;
+output moderate_river;
+output stable_river;

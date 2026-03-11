@@ -1,0 +1,22 @@
+// Example 1: Basic River System
+// This demonstrates simple river definition and basic flow calculations
+
+// Define a main river with moderate flow characteristics
+let main_river = root(50.0, 10.0);
+
+// Define a stream with different characteristics
+let stream = root(25.0, 5.0);
+
+// Combine the rivers
+let total_flow = main_river + stream;
+
+// Output the combined flow
+output total_flow;
+
+// Record some rainfall events
+rain 15.0;  // Heavy rain
+rain 8.0;   // Moderate rain
+rain 3.0;   // Light rain (below main_river trigger)
+
+// Run a 3-day simulation
+simulate 3;

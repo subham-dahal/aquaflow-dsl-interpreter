@@ -1,0 +1,31 @@
+// Example 2: Complex River Network
+// This demonstrates a more realistic river system with multiple tributaries
+
+// Define source rivers (headwaters)
+let source_north = root(100.0, 20.0);    // High flow, high rain trigger
+let source_south = root(75.0, 15.0);     // Medium flow, medium rain trigger
+let source_east = root(50.0, 10.0);      // Lower flow, lower rain trigger
+
+// Combine source rivers into main branches
+let north_branch = source_north + source_east;
+let south_branch = source_south;
+
+// Create the main river by combining branches
+let main_river = north_branch + south_branch;
+
+// Output individual components
+output source_north;
+output north_branch;
+output main_river;
+
+// Simulate a week of varying rainfall
+rain 25.0;  // Heavy storm
+rain 12.0;  // Moderate rain
+rain 5.0;   // Light rain
+rain 0.0;   // No rain
+rain 18.0;  // Another storm
+rain 7.0;   // Light rain
+rain 30.0;  // Major storm
+
+// Run 7-day simulation
+simulate 7;
