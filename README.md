@@ -2,6 +2,8 @@
 
 **AquaFlow** is a small, statement-based domain-specific language (DSL) for modelling and simulating river water flow over multiple days. It includes a hand-written scanner, recursive-descent parser, and a tree-walking interpreter, inspired by the architecture in *Crafting Interpreters* (Robert Nystrom).
 
+This project was created as part of a **university assignment** (COMP3000 A1) exploring language implementation techniques and a small, domain-specific simulation.
+
 ## What you can do with AquaFlow
 
 - Define river sources with a base flow and a rainfall trigger (`root(baseFlow, rainTrigger)`).
