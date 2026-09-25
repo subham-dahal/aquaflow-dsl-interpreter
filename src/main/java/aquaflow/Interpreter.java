@@ -1,3 +1,5 @@
+package aquaflow;
+
 import java.util.*;
 
 // Interprets and executes the water flow DSL programs

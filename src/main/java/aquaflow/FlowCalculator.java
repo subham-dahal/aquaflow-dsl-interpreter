@@ -1,3 +1,5 @@
+package aquaflow;
+
 import java.util.*;
 
 // Calculates water flow based on rainfall and river characteristics

@@ -1,3 +1,5 @@
+package aquaflow;
+
 import java.util.*;
 
 // Environment to store variables and their values during execution

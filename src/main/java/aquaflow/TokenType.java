@@ -1,3 +1,5 @@
+package aquaflow;
+
 
 enum TokenType {
     // Single-character tokens.
